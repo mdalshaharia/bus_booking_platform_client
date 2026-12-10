@@ -1,3 +1,4 @@
+import path from "node:path";
 import type { NextConfig } from "next";
 import { z } from "zod";
 
@@ -10,6 +11,9 @@ const env = z
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  turbopack: {
+    root: path.resolve(__dirname, "../.."),
+  },
   async rewrites() {
     return [
       {

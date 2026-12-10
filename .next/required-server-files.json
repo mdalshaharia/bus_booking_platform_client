@@ -342,10 +342,10 @@
     "htmlLimitedBots": "[\\w-]-Google|Google-[\\w-]|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight",
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
-    "repoRoot": "C:\\Users\\Noor Pc\\Desktop\\PH-14\\bus-boooking platform",
     "turbopack": {
       "root": "C:\\Users\\Noor Pc\\Desktop\\PH-14\\bus-boooking platform"
     },
+    "repoRoot": "C:\\Users\\Noor Pc\\Desktop\\PH-14\\bus-boooking platform\\apps\\web",
     "distDirRoot": ".next"
   },
   "appDir": "C:\\Users\\Noor Pc\\Desktop\\PH-14\\bus-boooking platform\\apps\\web",
