@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Noor%20Pc/Desktop/PH-14/bus-boooking%20platform/apps/web/components/pwa-register.tsx"],"sourcesContent":["\"use client\";\n\nimport { useEffect } from \"react\";\n\nexport function PwaRegister() {\n  useEffect(() => {\n    if (process.env.NODE_ENV !== \"production\") {\n      return;\n    }\n\n    if (!(\"serviceWorker\" in navigator)) {\n      return;\n    }\n\n    navigator.serviceWorker.register(\"/sw.js\").catch(() => {\n      /* registration failures are non-fatal */\n    });\n  }, []);\n\n  return null;\n}\n"],"names":["PwaRegister"],"mappings":";;;;AAEA;AAFA;;AAIO,SAASA;IACd,IAAA,kNAAS,EAAC;QACR,wCAA2C;YACzC;QACF;;;IASF,GAAG,EAAE;IAEL,OAAO;AACT"}}]
+}
